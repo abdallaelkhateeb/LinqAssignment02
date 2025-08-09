@@ -1,4 +1,6 @@
-﻿namespace LinqAssignment02
+﻿using System.Xml.Linq;
+
+namespace LinqAssignment02
 {
     internal class Program
     {
@@ -185,27 +187,53 @@
 
 
             #region Q1
-
+            //1. Find the unique Category names from Product List
+            //var result = ListGenerators.ProductList
+            //    .Select(product => product.Category)
+            //    .Distinct();
+            //result.print();
 
             #endregion
 
             #region Q2
-
+            //2. Produce a Sequence containing the unique first letter from both product and customer names.
+            //var result = ListGenerators.ProductList
+            //    .Select(product => product.ProductName[0])
+            //    .Union(ListGenerators.CustomerList.Select(customer => customer.CustomerName[0]))
+            //    .Distinct();
+            //result.print();
 
             #endregion
 
             #region Q3
+            //3. Create one sequence that contains the common first letter from both product and customer names.
+            //var result = ListGenerators.ProductList
+            //    .Select(product => product.ProductName[0])
+            //    .Intersect(ListGenerators.CustomerList.Select(customer => customer.CustomerName[0]));
+            //result.print();
+
 
             #endregion
 
             #region Q4
+            //4. Create one sequence that contains the first letters of product names that are not also first letters of customer names.
+            //var result = ListGenerators.ProductList
+            //    .Select(product => product.ProductName[0])
+            //    .Except(ListGenerators.CustomerList.Select(customer => customer.CustomerName[0]));
+            //result.print();
 
 
             #endregion
 
             #region Q5
+            //5. Create one sequence that contains the last Three Characters in each name of all customers and products, including any duplicates
+            //var result = ListGenerators.ProductList
+            //    .Select(product => product.ProductName.Substring(product.ProductName.Length - 3))
+            //    .Concat(ListGenerators.CustomerList.Select(customer => customer.CustomerName.Substring(customer.CustomerName.Length - 3)));
+            //result.print();
 
             #endregion
+
             #endregion
 
 
@@ -214,25 +242,55 @@
 
 
             #region Q1
+            //1. Get the first 3 orders from customers in Washington
+            //var result = ListGenerators.CustomerList
+            //    .Where(customer => customer.State == "WA")
+            //    .SelectMany(customer => customer.Orders)
+            //    .Take(3);
+            //result.print();
+
 
 
             #endregion
 
             #region Q2
+            //2. Get all but the first 2 orders from customers in Washington.
+            //var result = ListGenerators.CustomerList
+            //    .Where(customer => customer.State == "WA")
+            //    .SelectMany(customer => customer.Orders)
+            //    .Skip(2);
+            //result.print();
+
+
 
 
             #endregion
 
             #region Q3
+            //3. Return elements starting from the beginning of the array until a number is hit that is less than its position in the array.
+            //int[] numbers = { 5, 4, 1, 3, 9, 8, 6, 7, 2, 0 };
+            //var result = numbers.TakeWhile((number, index) => number >= index);
+            //result.print();
+
 
             #endregion
 
             #region Q4
+            //4.Get the elements of the array starting from the first element divisible by 3.
+            //int[] numbers = { 5, 4, 1, 3, 9, 8, 6, 7, 2, 0 };
+            //var result = numbers.SkipWhile(number => number % 3 != 0);
+            //result.print();
+
+
 
 
             #endregion
 
             #region Q5
+            //5. Get the elements of the array starting from the first element less than its position.
+            //int[] numbers = { 5, 4, 1, 3, 9, 8, 6, 7, 2, 0 };
+            //var result = numbers.SkipWhile((number, index) => number >= index);   
+            //result.print();
 
             #endregion
             #endregion
