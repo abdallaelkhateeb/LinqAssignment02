@@ -393,16 +393,50 @@ namespace LinqAssignment02
             #region LINQ -  Transformation Operators
 
             #region Q1
+            //1. Return a sequence of just the names of a list of products.
+            //var result = ListGenerators.ProductList
+            //    .Select(product => product.ProductName);
+            //result.print();
+
 
 
             #endregion
 
             #region Q2
+            //2. Produce a sequence of the uppercase and lowercase versions of each word in the original array (Anonymous Types).
+            // String[] words = { "aPPLE", "BlUeBeRrY", "cHeRry" };
+            //var result = words
+            //    .Select(word => new
+            //    {
+            //        UpperCase = word.ToUpper(),
+            //        LowerCase = word.ToLower()
+            //    });
+            //result.print();
 
 
             #endregion
 
             #region Q3
+            //3. Produce a sequence containing some properties of Products, including UnitPrice which is renamed to Price in the resulting type.
+            //var result = ListGenerators.ProductList
+            //    .Select(product => new
+            //    {
+            //        product.ProductName,
+            //        product.Category,
+            //        Price = product.UnitPrice,
+            //        product.UnitsInStock
+            //    });
+            //result.print();
+
+            #endregion
+
+            #region Q4
+            //4. Determine if the value of int in an array match their position in the array.
+            //int[] Arr = { 5, 4, 1, 3, 9, 8, 6, 7, 2, 0 };
+            //var result = Arr
+            //    .Select((number, index) => new { Number = number, MatchesPosition = number == index });
+            //result.print();
+
 
             #endregion
 
