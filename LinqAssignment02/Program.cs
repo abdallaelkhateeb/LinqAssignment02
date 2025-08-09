@@ -1,4 +1,11 @@
-﻿using System.Xml.Linq;
+﻿using System.Collections;
+using System.Collections.Concurrent;
+using System.Collections.Generic;
+using System.Diagnostics.Metrics;
+using System.Runtime.Intrinsics.X86;
+using System.Text.RegularExpressions;
+using System.Xml.Linq;
+using static System.Net.Mime.MediaTypeNames;
 
 namespace LinqAssignment02
 {
@@ -344,16 +351,38 @@ namespace LinqAssignment02
 
 
             #region Q1
-
+            //// Use group by to partition a list of numbers by their remainder when divided by 5
+            // List<int> numbers = new List<int> { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 };
+            // var result = numbers
+            //     .GroupBy(number => number % 5)
+            //     .Select(group => new { Remainder = group.Key, Numbers = group.ToList() });
+            // result.print();
 
             #endregion
 
             #region Q2
+            //Uses group by to partition a list of words by their first letter. Use dictionary_english.txt for Input
+            //string[] words = System.IO.File.ReadAllLines("dictionary_english.txt");
+            //var result = words
+            //    .GroupBy(word => word[0])
+            //    .Select(group => new { FirstLetter = group.Key, Words = group.ToList() });
+            //result.print();
+
+
 
 
             #endregion
 
             #region Q3
+            //Consider this Array as an Input
+            //String[] Arr = { "from", "salt", "earn", " last", "near", "form" };
+            //Use Group By with a custom comparer that matches words that are consists of the same Characters Together
+            //var result = Arr
+            //    .GroupBy(word => new string(word.OrderBy(c => c).ToArray()))
+            //    .Select(group => new { Key = group.Key, Words = group.ToList() });
+            //result.print();
+
+
 
             #endregion
 
