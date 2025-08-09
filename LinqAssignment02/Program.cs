@@ -300,16 +300,37 @@ namespace LinqAssignment02
 
 
             #region Q1
+            //1. Determine if any of the words in dictionary_english.txt (Read dictionary_english.txt into Array of String First) contain the substring 'ei'.
+            //string[] words = System.IO.File.ReadAllLines("dictionary_english.txt");
+            //var result = words.Any(word => word.Contains("ei"));
+            //result.print();
+
+
+
 
 
             #endregion
 
             #region Q2
+            //2. Return a grouped a list of products only for categories that have at least one product that is out of stock.
+            //var result = ListGenerators.ProductList
+            //    .GroupBy(product => product.Category)
+            //    .Where(group => group.Any(product => product.UnitsInStock == 0))
+            //    .Select(group => new { Category = group.Key, Products = group.ToList() });
+            //result.print();
 
 
             #endregion
 
             #region Q3
+            //3. Return a grouped a list of products only for categories that have all of their products in stock.
+
+            //var result = ListGenerators.ProductList
+            //    .GroupBy(product => product.Category)
+            //    .Where(group => group.All(product => product.UnitsInStock > 0))
+            //    .Select(group => new { Category = group.Key, Products = group.ToList() });
+            //result.print();
+
 
             #endregion
 
