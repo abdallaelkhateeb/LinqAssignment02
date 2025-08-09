@@ -36,44 +36,81 @@
             #region LINQ - Aggregate Operators
 
             #region Q1
+            //1. Uses Count to get the number of odd numbers in the array
+            //int[] Arr = { 5, 4, 1, 3, 9, 8, 6, 7, 2, 0 };
+            //var result = Arr.Count(x => x % 2 != 0);
+            //result.print();
 
 
             #endregion
 
             #region Q2
+            //2. Return a list of customers and how many orders each has.
+            //var result = ListGenerators.CustomerList
+            //    .Select(customer => new { customer.CustomerName, OrderCount = customer.Orders.Length });
 
+            //result.print();
 
             #endregion
 
             #region Q3
-
+            //3. Return a list of categories and how many products each has
+            //var result = ListGenerators.ProductList
+            //    .GroupBy(product => product.Category)
+            //    .Select(group => new { Category = group.Key, ProductCount = group.Count() });
+            //result.print();
             #endregion
 
             #region Q4
-
+            //4. Get the total of the numbers in an array.
+            //int[] Arr = { 5, 4, 1, 3, 9, 8, 6, 7, 2, 0 };
+            //var result = Arr.Sum();
+            //result.print();
 
             #endregion
 
             #region Q5
+            //5. Get the total number of characters of all words in dictionary_english.txt (Read dictionary_english.txt into Array of String First).
+            //string[] words = System.IO.File.ReadAllLines("dictionary_english.txt");
+            //var result = words.Sum(word => word.Length);
+            //result.print();
 
 
             #endregion
 
             #region Q6
-
+            //6. Get the length of the shortest word in dictionary_english.txt (Read dictionary_english.txt into Array of String First).
+            //string[] words = System.IO.File.ReadAllLines("dictionary_english.txt");
+            //var result = words.Min(word => word.Length);
+            //result.print();
 
             #endregion
 
             #region Q7
+            //7. Get the length of the longest word in dictionary_english.txt (Read dictionary_english.txt into Array of String First).
+            //string[] words = System.IO.File.ReadAllLines("dictionary_english.txt");
+            //var result = words.Max(word => word.Length);
+            //result.print();
 
             #endregion
 
             #region Q8
+            //8. Get the average length of the words in dictionary_english.txt (Read dictionary_english.txt into Array of String First).
+            //string[] words = System.IO.File.ReadAllLines("dictionary_english.txt");
+            //var result = words.Average(word => word.Length);
+            //result.print();
 
 
             #endregion
 
             #region Q9
+            //9. Get the total units in stock for each product category
+            //var result = ListGenerators.ProductList
+            //    .GroupBy(product => product.Category)
+            //    .Select(group => new { Category = group.Key, TotalUnitsInStock = group.Sum(product => product.UnitsInStock) });
+
+            //result.print();
+
 
 
             #endregion
@@ -81,23 +118,64 @@
 
 
             #region Q10
+            //10. Get the cheapest price among each category's products
+            //var result = ListGenerators.ProductList
+            //    .GroupBy(product => product.Category)
+            //    .Select(group => new { Category = group.Key, CheapestPrice = group.Min(product => product.UnitPrice) });
+            //result.print();
 
 
             #endregion
 
             #region Q11
+            //11. Get the products with the cheapest price in each category (Use Let)
+            //var result = ListGenerators.ProductList
+            //    .GroupBy(product => product.Category)
+            //    .Select(group => new
+            //    {
+            //        Category = group.Key,
+            //        CheapestProduct = group.OrderBy(product => product.UnitPrice).FirstOrDefault()
+            //    });
+            //result.print();
+
+
 
             #endregion
 
             #region Q12
+            //12. Get the most expensive price among each category's products.
+            //var result = ListGenerators.ProductList
+            //    .GroupBy(product => product.Category)
+            //    .Select(group => new { Category = group.Key, MostExpensivePrice = group.Max(product => product.UnitPrice) });
+            //result.print();
+
+
 
             #endregion
 
             #region Q13
+            //13. Get the products with the most expensive price in each category.
+            //var result = ListGenerators.ProductList
+            //    .GroupBy(product => product.Category)
+            //    .Select(group => new
+            //    {
+            //        Category = group.Key,
+            //        MostExpensiveProduct = group.OrderByDescending(product => product.UnitPrice).FirstOrDefault()
+            //    });
+            //result.print();
+
+
 
             #endregion
 
             #region Q14
+            //14. Get the average price of each category's products.
+            //var result = ListGenerators.ProductList
+            //    .GroupBy(product => product.Category)
+            //    .Select(group => new { Category = group.Key, AveragePrice = group.Average(product => product.UnitPrice) });
+            //result.print();
+
+
 
             #endregion
             #endregion
