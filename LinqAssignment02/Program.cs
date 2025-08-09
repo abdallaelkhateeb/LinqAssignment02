@@ -22,15 +22,17 @@
 
             #region Q3
             //3. Retrieve the second number greater than 5 
-            int[] Arr = { 5, 4, 1, 3, 9, 8, 6, 7, 2, 0 };
-            var result = Arr.Where(x => x > 5).Skip(1).FirstOrDefault();
-            result.print();
+            //int[] Arr = { 5, 4, 1, 3, 9, 8, 6, 7, 2, 0 };
+            //var result = Arr.Where(x => x > 5).Skip(1).FirstOrDefault();
+            //result.print();
 
 
             #endregion
 
 
             #endregion
+
+
 
         }
     }
